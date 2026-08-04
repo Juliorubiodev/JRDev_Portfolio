@@ -51,6 +51,10 @@ export const Projects = () => {
                     loading="lazy"
                     decoding="async"
                     className="w-full h-full object-cover"
+                    onError={(e) => {
+                      const img = e.currentTarget as HTMLImageElement;
+                      if (img.src !== DEFAULT_PROJECT_IMAGE) img.src = DEFAULT_PROJECT_IMAGE;
+                    }}
                     whileHover={{ scale: 1.1 }}
                     transition={{ duration: 0.4 }}
                   />
