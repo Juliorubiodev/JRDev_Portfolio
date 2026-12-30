@@ -90,7 +90,28 @@ export const translations = {
       liveDemo: "Go to Website",
       googlePlay: "Google Play",
       privateImplementation: "Private Implementation",
+      comingSoonPlay: "Coming soon to Google Play",
       items: [
+        {
+          title: "Anizen",
+          description:
+            "Native Android app to discover and track anime, built with MVVM and Jetpack Compose. It features typo-tolerant search with acronym support, detail pages, favorites with status and ratings, episode progress, a weekly airing schedule and push notifications. Firebase handles accounts and data, Room stores local progress, and a Python pipeline keeps the catalog updated. In development.",
+          tech: ["Kotlin", "Jetpack Compose", "MVVM", "Firebase", "Room", "Python"],
+          github: null,
+          demo: null,
+          comingSoon: true,
+          image: "/assets/projects/anizen.webp",
+        },
+        {
+          title: "CEDE · School Website & Admin Panel",
+          description:
+            "Client project for Centro Educativo Divina Enseñanza, a school in Santa Marta, Colombia: public website and internal admin panel. Families request certificates online, upload proof of payment and track progress with a code, while staff manage certificates, news, admissions and messages based on their role. Includes login lockout after failed attempts and a history of every status change. Delivered, pending deployment by the client.",
+          tech: ["Next.js", "TypeScript", "PostgreSQL", "Prisma", "Zod", "Tailwind CSS"],
+          github: null,
+          demo: null,
+          isPrivate: true,
+          image: "/assets/projects/cede.webp",
+        },
         {
           title: "Okarina",
           description:
@@ -99,15 +120,6 @@ export const translations = {
           github: null,
           demo: "https://play.google.com/store/apps/details?id=com.animotion.okarina&hl=es_CO&gl=US",
           image: "/assets/projects/okarina.webp",
-        },
-        {
-          title: "AI Agro-Tech Solution",
-          description:
-            "AI system for phytopathology detection (Cordana, Sigatoka, Pestalotiopsis) via image recognition in banana crops at all growth stages. It significantly reduces economic losses and enables the prediction of future banana stock for exportation.",
-          tech: ["Python", "TensorFlow", "Kotlin", "Firebase", "Firebase Auth"],
-          github: "https://github.com/Juliorubiodev/Banana-REPO",
-          demo: null,
-          image: "/assets/projects/ia-agro-tech.webp",
         },
         {
           title: "Tornimaq ERP & Private Cloud",
@@ -120,13 +132,41 @@ export const translations = {
           image: "/assets/projects/tornimaq.webp",
         },
         {
+          title: "World Cup 2026 Prediction Model",
+          description:
+            "Score prediction system combining an Elo-anchored Dixon-Coles model with betting market odds, plus a Monte Carlo simulation of the whole tournament. A decision layer picks each score based on the competition's scoring rules. I used it in a Polla Ya prediction pool with other developers and finished 1st, winning the €500 prize. Flask dashboard with live results, deployed with Docker on a VPS.",
+          tech: ["Python", "pandas", "SciPy", "Monte Carlo", "Flask", "Docker"],
+          github: "https://github.com/Juliorubiodev/worldcup2026-predictor",
+          demo: null,
+          image: "/assets/projects/mundial-2026.webp",
+        },
+        {
+          title: "AI Agro-Tech Solution",
+          description:
+            "AI system for phytopathology detection (Cordana, Sigatoka, Pestalotiopsis) via image recognition in banana crops at all growth stages. It significantly reduces economic losses and enables the prediction of future banana stock for exportation.",
+          tech: ["Python", "TensorFlow", "Kotlin", "Firebase", "Firebase Auth"],
+          github: "https://github.com/Juliorubiodev/Banana-REPO",
+          demo: null,
+          image: "/assets/projects/ia-agro-tech.webp",
+        },
+        {
           title: "One Piece TCG Card Manager",
           description:
-            "Full-stack platform to catalog, price, and sell a One Piece TCG collection. A FastAPI + SQLite backend imports a 3,900-card catalog and tracks market prices, while a computer-vision pipeline (OpenCV + ONNX OCR) reads photos of card piles to detect each card, its code, edition, and quantity — turning 52 phone photos into a 559-unit inventory. React + TypeScript SPA with token-based admin auth, light/dark theming, and bulk review tools.",
+            "Full-stack platform to catalog, price and sell a One Piece TCG collection of over 850 cards. A FastAPI + SQLite backend stores the catalog and market prices, while a computer vision pipeline (OpenCV + ONNX OCR) identifies each card, its code, edition and quantity from phone photos. The React + TypeScript site worked as a public sales catalog, and a shop in Málaga bought the whole collection for €4,500.",
           tech: ["FastAPI", "Python", "React", "TypeScript", "SQLite", "OpenCV", "OCR"],
           github: "https://github.com/Juliorubiodev/onepiece-cards",
           demo: null,
           image: "/assets/projects/onepiece-cards.webp",
+        },
+        {
+          title: "Smash OBS API",
+          description:
+            "Commissioned tool built for Smash Granada's tournament streams. Stage bans and picks are made on a tablet and appear instantly on the OBS broadcast through WebSockets. It enforces the ban order for each game, supports several matches at once, and lets the referee undo, reset or force a phase.",
+          tech: ["Node.js", "Express", "Socket.IO", "JavaScript", "OBS Studio"],
+          github: null,
+          demo: null,
+          isPrivate: true,
+          image: "/assets/projects/smash-obs.webp",
         },
       ],
     },
@@ -233,7 +273,28 @@ export const translations = {
       liveDemo: "Ver Sitio Web",
       googlePlay: "Google Play",
       privateImplementation: "Implementación Privada",
+      comingSoonPlay: "Próximamente en Google Play",
       items: [
+        {
+          title: "Anizen",
+          description:
+            "App Android nativa para descubrir y seguir anime, construida con MVVM y Jetpack Compose. Tiene un buscador que tolera errores y reconoce acrónimos, fichas, favoritos con estado y nota, progreso por episodio, horario semanal de emisión y notificaciones push. Firebase gestiona las cuentas y los datos, Room guarda el progreso local y un proceso en Python mantiene el catálogo actualizado. En desarrollo.",
+          tech: ["Kotlin", "Jetpack Compose", "MVVM", "Firebase", "Room", "Python"],
+          github: null,
+          demo: null,
+          comingSoon: true,
+          image: "/assets/projects/anizen.webp",
+        },
+        {
+          title: "CEDE · Web y Panel de Gestión",
+          description:
+            "Proyecto para el Centro Educativo Divina Enseñanza, un colegio de Santa Marta (Colombia): sitio público y panel interno. Las familias solicitan certificados en línea, suben el comprobante de pago y siguen el estado con un código, mientras el personal gestiona certificados, noticias, admisiones y mensajes según su rol. Incluye bloqueo de acceso tras intentos fallidos e historial de cada cambio de estado. Entregado, pendiente de despliegue por parte del cliente.",
+          tech: ["Next.js", "TypeScript", "PostgreSQL", "Prisma", "Zod", "Tailwind CSS"],
+          github: null,
+          demo: null,
+          isPrivate: true,
+          image: "/assets/projects/cede.webp",
+        },
         {
           title: "Okarina",
           description:
@@ -242,15 +303,6 @@ export const translations = {
           github: null,
           demo: "https://play.google.com/store/apps/details?id=com.animotion.okarina&hl=es_CO&gl=US",
           image: "/assets/projects/okarina.webp",
-        },
-        {
-          title: "Solución IA Agro-Tech",
-          description:
-            "Sistema de Inteligencia Artificial para la detección de fitopatologías (cordana, sigatoka, pestalotiopsis) por reconocimiento de imágenes en cultivos de plátano en todas las etapas de crecimiento, reduciendo pérdidas económicas significativas y permitiendo predecir las existencias futuras de plátanos de cara a la exportación.",
-          tech: ["Python", "TensorFlow", "Kotlin", "Firebase", "Firebase Auth"],
-          github: "https://github.com/Juliorubiodev/Banana-REPO",
-          demo: null,
-          image: "/assets/projects/ia-agro-tech.webp",
         },
         {
           title: "Tornimaq ERP & Nube Privada",
@@ -263,13 +315,41 @@ export const translations = {
           image: "/assets/projects/tornimaq.webp",
         },
         {
+          title: "Predicción del Mundial 2026",
+          description:
+            "Sistema que pronostica marcadores combinando un modelo Dixon-Coles anclado a Elo con las cuotas de las casas de apuestas, y que simula el torneo completo con Monte Carlo. Una capa de decisión elige cada marcador según las reglas de puntuación de la competición. Lo usé en una porra de la app Polla Ya con otros desarrolladores y quedé 1.º, con un premio de 500 €. Panel en Flask con resultados en vivo, desplegado con Docker en un VPS.",
+          tech: ["Python", "pandas", "SciPy", "Monte Carlo", "Flask", "Docker"],
+          github: "https://github.com/Juliorubiodev/worldcup2026-predictor",
+          demo: null,
+          image: "/assets/projects/mundial-2026.webp",
+        },
+        {
+          title: "Solución IA Agro-Tech",
+          description:
+            "Sistema de Inteligencia Artificial para la detección de fitopatologías (cordana, sigatoka, pestalotiopsis) por reconocimiento de imágenes en cultivos de plátano en todas las etapas de crecimiento, reduciendo pérdidas económicas significativas y permitiendo predecir las existencias futuras de plátanos de cara a la exportación.",
+          tech: ["Python", "TensorFlow", "Kotlin", "Firebase", "Firebase Auth"],
+          github: "https://github.com/Juliorubiodev/Banana-REPO",
+          demo: null,
+          image: "/assets/projects/ia-agro-tech.webp",
+        },
+        {
           title: "Gestor de Cartas One Piece TCG",
           description:
-            "Plataforma full-stack para catalogar, valorar y vender una colección de One Piece TCG. El backend FastAPI + SQLite importa un catálogo de 3.900 cartas y registra precios de mercado, mientras un pipeline de visión por computador (OpenCV + OCR ONNX) analiza fotos de pilas de cartas para detectar cada carta, su código, edición y cantidad — convirtiendo 52 fotos de móvil en un inventario de 559 unidades. SPA en React + TypeScript con autenticación admin por token, tema claro/oscuro y herramientas de revisión por lotes.",
+            "Plataforma full-stack para catalogar, valorar y vender una colección de One Piece TCG de más de 850 cartas. El backend en FastAPI + SQLite guarda el catálogo y los precios de mercado, y un sistema de visión por computador (OpenCV + OCR ONNX) identifica cada carta, su código, edición y cantidad a partir de fotos de móvil. La web en React + TypeScript sirvió como catálogo público de venta, y una tienda de Málaga compró la colección completa por 4.500 €.",
           tech: ["FastAPI", "Python", "React", "TypeScript", "SQLite", "OpenCV", "OCR"],
           github: "https://github.com/Juliorubiodev/onepiece-cards",
           demo: null,
           image: "/assets/projects/onepiece-cards.webp",
+        },
+        {
+          title: "Smash OBS API",
+          description:
+            "Herramienta creada por encargo para las retransmisiones de Smash Granada. Los baneos y la elección de escenario se hacen desde una tablet y aparecen al instante en la emisión de OBS mediante WebSockets. Controla el orden de baneos de cada partida, admite varios enfrentamientos a la vez y permite al árbitro deshacer, reiniciar o forzar una fase.",
+          tech: ["Node.js", "Express", "Socket.IO", "JavaScript", "OBS Studio"],
+          github: null,
+          demo: null,
+          isPrivate: true,
+          image: "/assets/projects/smash-obs.webp",
         },
       ],
     },

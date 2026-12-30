@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import { Github, ExternalLink, Download, Lock } from "lucide-react";
+import { Github, ExternalLink, Download, Lock, Clock } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
 import { useLanguage } from "@/contexts/LanguageContext";
@@ -116,6 +116,12 @@ export const Projects = () => {
                             </>
                           )}
                         </a>
+                      </Button>
+                    )}
+                    {"comingSoon" in project && project.comingSoon && (
+                      <Button variant="outline" size="sm" disabled className="flex-1 h-10 opacity-75 cursor-not-allowed">
+                        <Clock className="h-4 w-4 mr-2" />
+                        {t.projects.comingSoonPlay}
                       </Button>
                     )}
                     {"isPrivate" in project && project.isPrivate && (
