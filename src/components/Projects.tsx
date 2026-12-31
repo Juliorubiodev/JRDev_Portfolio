@@ -84,7 +84,7 @@ export const Projects = () => {
                   </div>
 
                   {/* Actions */}
-                  <div className="flex gap-3 pt-4 border-t border-border/50 mt-auto">
+                  <div className="flex flex-wrap gap-3 pt-4 border-t border-border/50 mt-auto">
                     {project.github && (
                       <Button variant="outline" size="sm" asChild className="flex-1 h-10">
                         <a

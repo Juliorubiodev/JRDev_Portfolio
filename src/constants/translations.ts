@@ -105,10 +105,10 @@ export const translations = {
         {
           title: "CEDE · School Website & Admin Panel",
           description:
-            "Client project for Centro Educativo Divina Enseñanza, a school in Santa Marta, Colombia: public website and internal admin panel. Families request certificates online, upload proof of payment and track progress with a code, while staff manage certificates, news, admissions and messages based on their role. Includes login lockout after failed attempts and a history of every status change. Delivered, pending deployment by the client.",
+            "Client project for Centro Educativo Divina Enseñanza, a school in Santa Marta, Colombia: public website and internal admin panel. Families request certificates online, upload proof of payment and track progress with a code, while staff manage certificates, news, admissions and messages based on their role. Includes login lockout after failed attempts and a history of every status change. Now live.",
           tech: ["Next.js", "TypeScript", "PostgreSQL", "Prisma", "Zod", "Tailwind CSS"],
           github: null,
-          demo: null,
+          demo: "https://cedeeducation.com",
           isPrivate: true,
           image: "/assets/projects/cede.webp",
         },
@@ -288,10 +288,10 @@ export const translations = {
         {
           title: "CEDE · Web y Panel de Gestión",
           description:
-            "Proyecto para el Centro Educativo Divina Enseñanza, un colegio de Santa Marta (Colombia): sitio público y panel interno. Las familias solicitan certificados en línea, suben el comprobante de pago y siguen el estado con un código, mientras el personal gestiona certificados, noticias, admisiones y mensajes según su rol. Incluye bloqueo de acceso tras intentos fallidos e historial de cada cambio de estado. Entregado, pendiente de despliegue por parte del cliente.",
+            "Proyecto para el Centro Educativo Divina Enseñanza, un colegio de Santa Marta (Colombia): sitio público y panel interno. Las familias solicitan certificados en línea, suben el comprobante de pago y siguen el estado con un código, mientras el personal gestiona certificados, noticias, admisiones y mensajes según su rol. Incluye bloqueo de acceso tras intentos fallidos e historial de cada cambio de estado. Ya está publicada.",
           tech: ["Next.js", "TypeScript", "PostgreSQL", "Prisma", "Zod", "Tailwind CSS"],
           github: null,
-          demo: null,
+          demo: "https://cedeeducation.com",
           isPrivate: true,
           image: "/assets/projects/cede.webp",
         },
